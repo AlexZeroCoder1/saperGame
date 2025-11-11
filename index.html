@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Сапер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="app" role="application" aria-label="Minesweeper">
+        <header>
+            <h1>Сапер</h1>
+            <div class="controls">
+                <label>
+                    Рівень:
+                    <select id="preset">
+                        <option value="easy">Легкий (9×9, 10 мин)</option>
+                        <option value="medium">Середній (16×16, 40 мин)</option>
+                        <option value="hard">Важкий (16×30, 99 мин)</option>
+                        <option value="custom">Пользовательский</option>
+                    </select>
+                </label>
+                <label id="custom-controls" style="display:none">
+                    Ширина <input id="w" type="number" min="5" max="40" value="9" style="width:68px">
+                    Висота <input id="h" type="number" min="5" max="40" value="9" style="width:68px">
+                    Міни <input id="m" type="number" min="1" value="10" style="width:68px">
+                </label>
+                <button id="restart">Новая игра</button>
+            </div>
+            <div class="status">
+                <div class="chip" id="mines-left">M: 0</div>
+                <div class="chip" id="timer">00:00</div>
+            </div>
+        </header>
+
+        <div class="board-wrap">
+            <div id="board" class="board" role="grid" aria-label="Поле игры"></div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
